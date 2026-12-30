@@ -1,0 +1,18 @@
+.container {
+    height: 200px;
+    width: 300px;
+    background-color: rgb(200, 11, 11);
+    animation: boxColor 2s linear 3 reverse;
+
+
+}
+
+@keyframes boxColor {
+    from {
+        background-color: rgb(11, 27, 200);
+    }
+
+    to {
+        background-color: rgb(200, 11, 134);
+    }
+}

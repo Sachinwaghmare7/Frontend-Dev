@@ -1,0 +1,87 @@
+/* h1 {
+    background-color: yellow;
+}
+
+@media(max-width: 400px) and (min-width:200) {
+    h1 {
+        background-color: red;
+        color: white;
+    }
+
+    div {
+        height: 100px;
+        width: 100px;
+        background-color: blue;
+    }
+}
+
+@media (orientation:landscape) {
+    h1 {
+        background-color: aqua;
+    }
+} */
+
+/* .container {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.cat {
+    height: 600px;
+    width: 350px;
+    border: 2px solid black;
+    display: inline-block;
+    border-radius: 15px;
+
+
+
+
+
+}
+
+.dog {
+    height: 600px;
+    width: 350px;
+    border: 2px solid black;
+    display: inline-block;
+    justify-content: center;
+    border-radius: 15px;
+
+
+
+}
+
+img {
+    height: 200px;
+    width: 300px;
+    display: flex;
+    position: relative;
+    margin: 20px 0px 0px 20px;
+    border-radius: 20px;
+
+    justify-content: center;
+} */
+.card {
+    width: 400px;
+    border-radius: 15px;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 10px;
+}
+
+img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+@media(max-width:375px) {
+    .container {
+        flex-wrap: wrap;
+    }
+}

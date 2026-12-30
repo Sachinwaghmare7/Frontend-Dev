@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML level 3</title>
+</head>
+
+<body>
+    <table border="black">
+        <caption> this is the fruit table </caption>
+        <!-- table header-->
+        <thead>
+            <tr>
+                <th rowspan="2"> name </th>
+                <th colspan="2"> price </th>
+            </tr>
+            <tr>
+                <td>INR</td>
+                <td>USD</td>
+
+            </tr>
+
+        </thead>
+        <!-- table body-->
+        <tbody>
+            <tr>
+                <td> mango </td>
+                <td> 50</td>
+                <td>0.5</td>
+            </tr>
+            <tr>
+                <td> orange </td>
+                <td> 60</td>
+                <td>0.6</td>
+            </tr>
+            <tr>
+                <td> banana </td>
+                <td> 70</td>
+                <td>0.7</td>
+            </tr>
+        </tbody>
+    </table>
+    <table border="black">
+        <tr>
+            <td rowspan="2"></td>
+            <td colspan="2">Average</td>
+            <td rowspan="2">Red eyes</td>
+        </tr>
+        <tr>
+            <td>weight</td>
+            <td> height</td>
+        </tr>
+        <tbody>
+            <tr>
+                <td>males</td>
+
+                <td>70</td>
+                <td>20</td>
+                <td>40%</td>
+
+            </tr>
+            <tr>
+
+            </tr>
+        </tbody>
+
+    </table>
+
+    <!-- below code showing form inpute type -->
+    <div>
+        <form>
+            <label for="username"> username
+                <input type="text" placeholder="Enter your name " id="username">
+            </label>
+            <label> Enter your password
+                <input type="password" placeholder="Enter your password ">
+            </label>
+            <label> Enter your age
+                <input type="number" placeholder="Enter your age ">
+            </label>
+            <label> Enter the time
+                <input type="time">
+            </label>
+            <label> Choose a color
+                <input type="color">
+            </label>
+            <label> Enter your date of birth
+                <input type="date">
+            </label>
+        </form>
+    </div>
+
+    <hr>
+    <form action="https://www.youtube.com/results">
+        <input type="text" placeholder="search in youtube" name="search_query"><button>search</button>
+    </form>
+
+    <hr>
+    <form action="https://www.google.com/search">
+        <input type="text" placeholder="Search anything here" name="q">
+
+
+        <label>i am 18+
+            <input type="checkbox" name="checkbox" checked>
+
+            <button>search</button>
+    </form>
+
+    <!-- <hr>
+    <form action="/server">
+        <input type="radio" name="fruit" id="apple" value="apple">
+        <label for="apple">apple</label>
+        <input type="radio" name="fruit" id="mango" value="mango">
+        <label for="mango">mango</label>
+        <input type="radio" name="fruit" id="banana" value="banana">
+        <label for="banana">banana</label>
+        <button>submit</button>
+    </form>
+
+    <hr> -->
+
+    <form action="/server">
+        <input type="checkbox" name="subjects" id="math" value="math" />
+        <label for="math">math</label>
+        <input type="checkbox" name="subjects" id="science" value="science" />
+        <label for="science">science</label>
+        <input type="checkbox" name="subjects" id="english" value="english" />
+        <label for="english">english</label>
+        <button>submit</button>
+    </form>
+
+    <select name="profession" id="profession">
+        <option value="student">select your option</option>
+        <option value="teacher" selected>teacher</option>
+        <option value="engineer">engineer</option>
+
+    </select>
+    <div>
+        <label for="value">select your volume level</label>
+        <input type="range" min="0" max="100" step="10" name="value">
+    </div>
+
+    <div>
+        <label for="feedback"> feedback
+
+        </label>
+        <textarea name="feedback"></textarea>
+
+    </div>
+
+    <hr>
+    <hr>
+
+    <form action="/sign">
+        <label for="first name">Enter your first name </label>
+        <input type="text" placeholder="Enter your first name" name="first name" id=" first name">
+        <label for="Last name">Enter your last name </label>
+        <input type="text" placeholder="Enter your last name" name="Last name" id="Last name">
+        <label for="male">Male</label>
+        <input type="radio" name="select gender" value="male">
+        <label for="female">Female</label>
+        <input type="radio" name="select gender" value="female">
+
+        <label>do you agree to the all term and conditions</label> <input type="checkbox" name="terms" value="agree"
+            checked>
+        <button>submit</button>
+    </form>
+
+</body>
+
+
+</html>

@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.mainbox {
+    background-image: url("camera.jfif");
+    height: 100vh;
+    background-size: cover;
+}
+
+#check {
+    display: none;
+}
+
+.btn_one {
+    position: absolute;
+    top: 13px;
+    padding-left: 10px;
+}
+
+
+.slidebar_menu {
+    background-color: rgba(219, 219, 219, 0.259);
+    height: 100vh;
+    width: 250px;
+    opacity: 0.5;
+    position: absolute;
+    left: -300px;
+
+
+}
+
+.slidebar_menu .logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 400px;
+    padding: 40px;
+}
+
+.list a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 0px 20px;
+    padding: 10px;
+}
+
+.slidebar_menu li {
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+.list i {
+    color: white;
+
+}
+
+.btn_two {
+    position: absolute;
+    top: 13px;
+    padding-left: 215px;
+}
+
+.btn_two i {
+    color: white;
+}
+
+.media {
+    position: absolute;
+    bottom: 50px;
+    left: 40px;
+
+
+}
+
+.media i {
+    color: white;
+    padding: 7px;
+    opacity: 0.5;
+
+}
+
+.media i:hover {
+    box-shadow: -1px 2px -1px 3px;
+
+    opacity: 1;
+    scale: 1.2;
+}
+
+#check:checked~.slidebar_menu {
+    left: 0;
+}
+
+#check:checked~.btn_one i {
+    opacity: 0;
+}

@@ -1,0 +1,23 @@
+body {
+    text-align: center;
+
+}
+
+div {
+    height: 100px;
+    width: 500px;
+    border: 1px solid black;
+    margin: auto;
+}
+
+.btn {
+    background-color: red;
+}
+
+.btn:hover {
+    position: absolute;
+    opacity: 0%;
+    bottom: 20%;
+
+    background-color: red;
+}

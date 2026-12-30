@@ -1,0 +1,34 @@
+.red {
+    color: red;
+}
+
+.blue {
+    color: blue;
+}
+
+.div1 {
+    background-color: pink;
+    border: 1px solid black;
+
+}
+
+.newH {
+    color: yellow;
+
+}
+
+.newP {
+    color: skyblue;
+}
+
+#btn {
+    color: red;
+}
+
+.btnstyle {
+    background-color: yellow;
+}
+
+u {
+    color: purple;
+}

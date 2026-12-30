@@ -1,0 +1,17 @@
+.inner1 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpLmP9hTnJnCXcRJOGAqNAh-HW0bJ8I-dxugtdj3Bs-Q&s=10);
+    background-size: contain;
+    height: 200px;
+    width: 100px;
+    border: 1px solid black;
+    display: inline-block;
+
+
+}
+
+.inner {
+    height: 200px;
+    width: 100px;
+    border: 1px solid black;
+    display: inline-block;
+}
